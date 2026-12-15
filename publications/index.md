@@ -16,14 +16,6 @@ permalink: /publications/
 
 <section markdown="0" aria-labelledby="year-2026"><h2 class="pub-year" id="year-2026">2026</h2>
 <article class="pub-entry">
-  <h3><span class="pub-number">28</span>A dual-function liposomal nanotherapy restores neuroimmune homeostasis to alleviate sepsis-associated lung injury</h3>
-  <p>Yue Chen, Xiaolin Liu, Jiarui Dou, Xue Mi, Jiaxin Yan, Xuejing Duan, Jiayi Shen, Minggao Zhao*, <strong>Gaofei Wei</strong>*, Le Yang*</p>
-  <p class="pub-meta">
-    <i>Journal of Nanobiotechnology</i>, 2026. Published online 14 December 2026.
-    <a class="pub-link" href="https://link.springer.com/article/10.1186/s12951-026-05385-z" target="_blank" rel="noopener">Publisher</a> <span aria-hidden="true">·</span> <a class="pub-link" href="https://pubmed.ncbi.nlm.nih.gov/?term=10.1186%2Fs12951-026-05385-z%5BAID%5D" target="_blank" rel="noopener" title="Search PubMed by DOI">PubMed</a>
-  </p>
-</article>
-<article class="pub-entry">
   <h3><span class="pub-number">27</span>A Nanoplatform Integrating Metabolic and Neuroimmune Signaling Protects Against Sepsis-Induced Lung Injury</h3>
   <p>Jiarui Dou, Jiaxin Yan, Wen Zhang, Xiaolin Liu, Ye Chen, Yue Chen, Ye Wang, Xiaobin Pang*, Junke Song*, <strong>Gaofei Wei</strong>*</p>
   <p class="pub-meta">
